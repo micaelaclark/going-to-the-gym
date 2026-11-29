@@ -2849,6 +2849,51 @@
       "weight": 0,
       "note": "Accidentally more quad-focused",
       "muscles": ["core", "quads"]
+    },
+    {
+      "id": "a1b2c3d4-0261-0261-0261-000000000261",
+      "date": "2026-11-29",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 8,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0262-0262-0262-000000000262",
+      "date": "2026-11-29",
+      "exercise": "Pull Down",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 8,
+      "rep3": 8,
+      "weight": 65,
+      "note": "Struggling to feel back engagement — drop weight next time",
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0263-0263-0263-000000000263",
+      "date": "2026-11-29",
+      "exercise": "Bicep Curl",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 9,
+      "rep3": 9,
+      "weight": 25,
+      "muscles": ["biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0264-0264-0264-000000000264",
+      "date": "2026-11-29",
+      "exercise": "Hip Thrust",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 8,
+      "rep3": 7,
+      "weight": 90,
+      "muscles": ["glutes", "hamstrings"]
     }
   ],
   "running": [
