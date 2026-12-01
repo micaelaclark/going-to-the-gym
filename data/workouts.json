@@ -2894,6 +2894,36 @@
       "rep3": 7,
       "weight": 90,
       "muscles": ["glutes", "hamstrings"]
+    },
+    {
+      "id": "a1b2c3d4-0265-0265-0265-000000000265",
+      "date": "2026-12-01",
+      "exercise": "Plank Hold",
+      "sets": 3,
+      "timed": true,
+      "rep1": 45,
+      "muscles": ["core"]
+    },
+    {
+      "id": "a1b2c3d4-0266-0266-0266-000000000266",
+      "date": "2026-12-01",
+      "exercise": "Side Plank",
+      "sets": 2,
+      "timed": true,
+      "rep1": 30,
+      "note": "Each side",
+      "muscles": ["core"]
+    },
+    {
+      "id": "a1b2c3d4-0267-0267-0267-000000000267",
+      "date": "2026-12-01",
+      "exercise": "Bird Dog",
+      "sets": 2,
+      "rep1": 10,
+      "rep2": 10,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
     }
   ],
   "running": [
@@ -3198,6 +3228,11 @@
       "date": "2026-11-29",
       "distance": 3,
       "speed": 7.06
+    },
+    {
+      "date": "2026-12-01",
+      "distance": 2,
+      "speed": 5.0
     }
   ],
   "journal": [
@@ -3254,7 +3289,8 @@
     { "id": "s1t2r3e4-0009-0009-0009-000000000009", "date": "2026-10-26" },
     { "id": "s1t2r3e4-0010-0010-0010-000000000010", "date": "2026-10-27" },
     { "id": "s1t2r3e4-0011-0011-0011-000000000011", "date": "2026-11-02" },
-    { "id": "s1t2r3e4-0012-0012-0012-000000000012", "date": "2026-11-14" }
+    { "id": "s1t2r3e4-0012-0012-0012-000000000012", "date": "2026-11-14" },
+    { "id": "s1t2r3e4-0013-0013-0013-000000000013", "date": "2026-12-01" }
   ],
   "cardio": [
     { "date": "2026-06-22", "type": "stair climber", "duration": 10 },
