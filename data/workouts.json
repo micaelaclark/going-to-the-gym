@@ -2924,6 +2924,51 @@
       "weight": 0,
       "note": "Each side",
       "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0268-0268-0268-000000000268",
+      "date": "2026-12-02",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 8,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0269-0269-0269-000000000269",
+      "date": "2026-12-02",
+      "exercise": "Hip Adduction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 9,
+      "weight": 165,
+      "note": "To failure — 29+ total reps",
+      "muscles": ["adductors"]
+    },
+    {
+      "id": "a1b2c3d4-0270-0270-0270-000000000270",
+      "date": "2026-12-02",
+      "exercise": "Shoulder Press",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 7,
+      "rep3": 6,
+      "weight": 38,
+      "muscles": ["shoulders", "triceps"]
+    },
+    {
+      "id": "a1b2c3d4-0271-0271-0271-000000000271",
+      "date": "2026-12-02",
+      "exercise": "Hip Abduction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 8,
+      "rep3": 8,
+      "weight": 145,
+      "muscles": ["glutes", "abductors"]
     }
   ],
   "running": [
@@ -3232,6 +3277,11 @@
     {
       "date": "2026-12-01",
       "distance": 2,
+      "speed": 5.0
+    },
+    {
+      "date": "2026-12-02",
+      "distance": 1,
       "speed": 5.0
     }
   ],
