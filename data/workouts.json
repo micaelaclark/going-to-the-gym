@@ -2969,6 +2969,50 @@
       "rep3": 8,
       "weight": 145,
       "muscles": ["glutes", "abductors"]
+    },
+    {
+      "id": "a1b2c3d4-0272-0272-0272-000000000272",
+      "date": "2026-12-05",
+      "exercise": "Vertical Traction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 60,
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0273-0273-0273-000000000273",
+      "date": "2026-12-05",
+      "exercise": "Dual Pulley Low Row",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 40,
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0274-0274-0274-000000000274",
+      "date": "2026-12-05",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 8,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0275-0275-0275-000000000275",
+      "date": "2026-12-05",
+      "exercise": "Rear Delt Fly",
+      "sets": 3,
+      "rep1": 5,
+      "rep2": 5,
+      "rep3": 3,
+      "weight": 40,
+      "muscles": ["shoulders", "back"]
     }
   ],
   "running": [
@@ -3288,6 +3332,11 @@
       "date": "2026-12-04",
       "distance": 4.2,
       "speed": 6.19
+    },
+    {
+      "date": "2026-12-05",
+      "distance": 2,
+      "speed": 6.56
     }
   ],
   "journal": [
