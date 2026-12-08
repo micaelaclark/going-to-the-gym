@@ -3013,6 +3013,61 @@
       "rep3": 3,
       "weight": 40,
       "muscles": ["shoulders", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0276-0276-0276-000000000276",
+      "date": "2026-12-08",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0277-0277-0277-000000000277",
+      "date": "2026-12-08",
+      "exercise": "Vertical Traction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 9,
+      "weight": 60,
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0278-0278-0278-000000000278",
+      "date": "2026-12-08",
+      "exercise": "Ab Lift",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 7,
+      "weight": 0,
+      "muscles": ["core"]
+    },
+    {
+      "id": "a1b2c3d4-0279-0279-0279-000000000279",
+      "date": "2026-12-08",
+      "exercise": "Shoulder Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 9,
+      "rep3": 8,
+      "weight": 23,
+      "muscles": ["shoulders", "triceps"]
+    },
+    {
+      "id": "a1b2c3d4-0280-0280-0280-000000000280",
+      "date": "2026-12-08",
+      "exercise": "Hip Thrust",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 7,
+      "rep3": 7,
+      "weight": 90,
+      "muscles": ["glutes", "hamstrings"]
     }
   ],
   "running": [
@@ -3337,6 +3392,11 @@
       "date": "2026-12-05",
       "distance": 2,
       "speed": 6.56
+    },
+    {
+      "date": "2026-12-07",
+      "distance": 1.5,
+      "speed": 6.67
     }
   ],
   "journal": [
