@@ -3068,6 +3068,55 @@
       "rep3": 7,
       "weight": 90,
       "muscles": ["glutes", "hamstrings"]
+    },
+    {
+      "id": "a1b2c3d4-0281-0281-0281-000000000281",
+      "date": "2026-12-10",
+      "exercise": "Leg Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 260,
+      "muscles": ["quads", "hamstrings", "glutes"]
+    },
+    {
+      "id": "a1b2c3d4-0282-0282-0282-000000000282",
+      "date": "2026-12-10",
+      "exercise": "Hip Adduction",
+      "sets": 3,
+      "rep1": 40,
+      "rep2": 25,
+      "rep3": 20,
+      "weight": 165,
+      "starred": true,
+      "note": "85 total reps 🤯",
+      "muscles": ["adductors"]
+    },
+    {
+      "id": "a1b2c3d4-0283-0283-0283-000000000283",
+      "date": "2026-12-10",
+      "exercise": "Hip Abduction",
+      "sets": 3,
+      "rep1": 11,
+      "rep2": 10,
+      "rep3": 8,
+      "weight": 150,
+      "starred": true,
+      "note": "New weight PR (previously 145 max)",
+      "muscles": ["glutes", "abductors"]
+    },
+    {
+      "id": "a1b2c3d4-0284-0284-0284-000000000284",
+      "date": "2026-12-10",
+      "exercise": "Bird Dog",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
     }
   ],
   "running": [
