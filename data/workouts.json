@@ -3152,6 +3152,18 @@
       "rep3": 10,
       "weight": 15,
       "muscles": ["calves"]
+    },
+    {
+      "id": "a1b2c3d4-0288-0288-0288-000000000288",
+      "date": "2026-12-14",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 65,
+      "note": "Felt harder than usual — triceps carrying more load (chest fatigued from 85 PR 3d ago)",
+      "muscles": ["chest", "triceps", "shoulders"]
     }
   ],
   "running": [
