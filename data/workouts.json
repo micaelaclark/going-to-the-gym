@@ -3185,6 +3185,16 @@
       "weight": 0,
       "note": "Each side — getting sweaty!",
       "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0291-0291-0291-000000000291",
+      "date": "2026-12-14",
+      "exercise": "Bird Dog Elbow-to-Knee",
+      "sets": 1,
+      "rep1": 10,
+      "weight": 0,
+      "note": "Progression variant — each side",
+      "muscles": ["core", "back"]
     }
   ],
   "running": [
