@@ -3164,6 +3164,17 @@
       "weight": 65,
       "note": "Felt harder than usual — triceps carrying more load (chest fatigued from 85 PR 3d ago)",
       "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0289-0289-0289-000000000289",
+      "date": "2026-12-14",
+      "exercise": "Vertical Traction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 8,
+      "weight": 60,
+      "muscles": ["back", "biceps"]
     }
   ],
   "running": [
