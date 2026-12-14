@@ -3481,6 +3481,11 @@
       "date": "2026-12-07",
       "distance": 1.5,
       "speed": 6.67
+    },
+    {
+      "date": "2026-12-12",
+      "distance": 2,
+      "speed": 6.67
     }
   ],
   "journal": [
