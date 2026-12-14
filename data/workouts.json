@@ -3175,6 +3175,16 @@
       "rep3": 8,
       "weight": 60,
       "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0290-0290-0290-000000000290",
+      "date": "2026-12-14",
+      "exercise": "Bird Dog",
+      "sets": 1,
+      "rep1": 10,
+      "weight": 0,
+      "note": "Each side — getting sweaty!",
+      "muscles": ["core", "back"]
     }
   ],
   "running": [
