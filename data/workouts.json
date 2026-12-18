@@ -3195,6 +3195,72 @@
       "weight": 0,
       "note": "Progression variant — each side",
       "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0292-0292-0292-000000000292",
+      "date": "2026-12-18",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0293-0293-0293-000000000293",
+      "date": "2026-12-18",
+      "exercise": "Rear Delt Fly",
+      "sets": 3,
+      "rep1": 6,
+      "rep2": 6,
+      "rep3": 6,
+      "weight": 40,
+      "muscles": ["shoulders", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0294-0294-0294-000000000294",
+      "date": "2026-12-18",
+      "exercise": "Leg Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 200,
+      "muscles": ["quads", "hamstrings", "glutes"]
+    },
+    {
+      "id": "a1b2c3d4-0295-0295-0295-000000000295",
+      "date": "2026-12-18",
+      "exercise": "Vertical Traction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 50,
+      "note": "Lighter — form focus",
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0296-0296-0296-000000000296",
+      "date": "2026-12-18",
+      "exercise": "Bird Dog",
+      "sets": 1,
+      "rep1": 5,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0297-0297-0297-000000000297",
+      "date": "2026-12-18",
+      "exercise": "Bird Dog Elbow-to-Knee",
+      "sets": 2,
+      "rep1": 10,
+      "rep2": 10,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
     }
   ],
   "running": [
