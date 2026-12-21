@@ -3261,6 +3261,39 @@
       "weight": 0,
       "note": "Each side",
       "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0298-0298-0298-000000000298",
+      "date": "2026-12-21",
+      "exercise": "Dual Pulley Low Row",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 8,
+      "rep3": 8,
+      "weight": 45,
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0299-0299-0299-000000000299",
+      "date": "2026-12-21",
+      "exercise": "Hip Thrust",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 6,
+      "rep3": 6,
+      "weight": 90,
+      "muscles": ["glutes", "hamstrings"]
+    },
+    {
+      "id": "a1b2c3d4-0300-0300-0300-000000000300",
+      "date": "2026-12-21",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 65,
+      "muscles": ["chest", "triceps", "shoulders"]
     }
   ],
   "running": [
@@ -3600,6 +3633,11 @@
       "date": "2026-12-19",
       "distance": 3.2,
       "speed": 5.84
+    },
+    {
+      "date": "2026-12-21",
+      "distance": 2,
+      "speed": 5.0
     }
   ],
   "journal": [
