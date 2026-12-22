@@ -3294,6 +3294,28 @@
       "rep3": 10,
       "weight": 65,
       "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0301-0301-0301-000000000301",
+      "date": "2026-12-22",
+      "exercise": "Hip Adduction",
+      "sets": 3,
+      "rep1": 15,
+      "rep2": 15,
+      "rep3": 15,
+      "weight": 165,
+      "muscles": ["adductors"]
+    },
+    {
+      "id": "a1b2c3d4-0302-0302-0302-000000000302",
+      "date": "2026-12-22",
+      "exercise": "Hip Abduction",
+      "sets": 3,
+      "rep1": 8,
+      "rep2": 6,
+      "rep3": 6,
+      "weight": 150,
+      "muscles": ["glutes", "abductors"]
     }
   ],
   "running": [
@@ -3637,6 +3659,11 @@
     {
       "date": "2026-12-21",
       "distance": 2,
+      "speed": 5.0
+    },
+    {
+      "date": "2026-12-22",
+      "distance": 1,
       "speed": 5.0
     }
   ],
