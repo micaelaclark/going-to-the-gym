@@ -3316,6 +3316,97 @@
       "rep3": 6,
       "weight": 150,
       "muscles": ["glutes", "abductors"]
+    },
+    {
+      "id": "a1b2c3d4-0303-0303-0303-000000000303",
+      "date": "2026-12-27",
+      "exercise": "Chest Press",
+      "sets": 3,
+      "rep1": 5,
+      "rep2": 5,
+      "rep3": 3,
+      "weight": 70,
+      "note": "New (third) machine — harder than her usual",
+      "muscles": ["chest", "triceps", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0304-0304-0304-000000000304",
+      "date": "2026-12-27",
+      "exercise": "Dual Pulley Low Row",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 8,
+      "rep3": 7,
+      "weight": 55,
+      "note": "10 lb jump from last time (45)",
+      "muscles": ["back", "biceps"]
+    },
+    {
+      "id": "a1b2c3d4-0305-0305-0305-000000000305",
+      "date": "2026-12-27",
+      "exercise": "Assisted Dip",
+      "sets": 3,
+      "rep1": 5,
+      "rep2": 5,
+      "rep3": 5,
+      "weight": 60,
+      "note": "New exercise — 60 lbs = assist (not load). Triceps + chest.",
+      "muscles": ["triceps", "chest", "shoulders"]
+    },
+    {
+      "id": "a1b2c3d4-0306-0306-0306-000000000306",
+      "date": "2026-12-27",
+      "exercise": "Bird Dog",
+      "sets": 1,
+      "rep1": 5,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0307-0307-0307-000000000307",
+      "date": "2026-12-27",
+      "exercise": "Bird Dog Elbow-to-Knee",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 0,
+      "note": "Each side",
+      "muscles": ["core", "back"]
+    },
+    {
+      "id": "a1b2c3d4-0308-0308-0308-000000000308",
+      "date": "2026-12-27",
+      "exercise": "Calf Raise",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 17.5,
+      "muscles": ["calves"]
+    },
+    {
+      "id": "a1b2c3d4-0309-0309-0309-000000000309",
+      "date": "2026-12-27",
+      "exercise": "Hip Abduction",
+      "sets": 3,
+      "rep1": 10,
+      "rep2": 10,
+      "rep3": 10,
+      "weight": 145,
+      "muscles": ["glutes", "abductors"]
+    },
+    {
+      "id": "a1b2c3d4-0310-0310-0310-000000000310",
+      "date": "2026-12-27",
+      "exercise": "Hip Adduction",
+      "sets": 2,
+      "rep1": 10,
+      "rep2": 8,
+      "weight": 170,
+      "note": "3rd set cut off / not captured",
+      "muscles": ["adductors"]
     }
   ],
   "running": [
